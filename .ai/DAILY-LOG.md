@@ -1,30 +1,23 @@
-﻿# لاگ روزانه
+# DAILY-LOG.md — دانش‌یار پرو
 
-## ۱۰ آبان ۱۴۰۵ (۱ نوامبر ۲۰۲۶)
-### کارهای انجام‌شده
-- بازگشت از استراحت
-- فاز ۱ کامل شد: ساخت فایل‌های پایه .ai/
-- رفع ۳ مشکل امنیتی (XSS در Modal.ts، XSS در Router.ts، quota bypass در ai-proxy)
-- کامیت 7e537e1: fix(security): resolve XSS and quota bypass
-- نصب Graphify 0.9.97 (با uv و graphifyy)
-- اتوماسیون GitHub Actions (graphify-update.yml)
-- تحلیل گراف: شناسایی ۵ community ضعیف
-- ساخت MASTER-PLAN.md
-- مرحله A1: استخراج DemoDataService از main.ts
-- کامیت 7b0e3f1: refactor: extract DemoDataService
+## تاریخ: ۱۴۰۵/۱۲/۱۲ (۲۰۲۶-۱۲-۱۲)
 
-### کارهای فردا
-- Push کردن کامیت 7b0e3f1 (VPN خاموش بود)
-- بررسی گراف آپدیت شده
-- مرحله A2: تحلیل Pomodoro (اگر وقت داشت)
-- مرحله B1: EventBus برای Pomodoro (اگر وقت بیشتری داشت)
+### برگشت کاربر
+- دسترسی به پروژه پس از قطعه Zeit
+- تمرکز برNorming (orганизация) وضعیت
 
-### مشکلات
-- VPN خاموش بود → push نشد
-- OpenCode کار نمی‌کند (مشکل اتصال)
-- ZCode عالی کار می‌کند
+### هدف جلسه نظم‌دهی
+- ساخت snapshot وضعیت پروژه (.ai/)
+- ایمن‌سازی лока (.git/info/exclude)
+- آماده‌سازی برای merge آمن origin main
 
-### یادداشت‌های مهم
-- ZCode یک تله singleton Logger را کشف کرد و درست حل کرد
-- C37 (main.ts) الان ۱۸٪ cohesion دارد (از ۲۰٪ بهتر)
-- C0 (Router+Pomodoro) با cohesion ۵٪، اولویت بعدی است
+### نتیجه
+- PROJECT-STATUS.md ساخت/به‌روز شد (5 challenges, 3 risks, 1 checkpoint)
+- NEXT-ACTION.md ساخت (یک قدم کوچک)
+- .git/info/exclude به‌روز شده (zcode/, mcp-results/)
+- repo 30 commit behind origin (safe, no reset --hard)
+
+### قدم بعدی
+- `git merge origin/main` امن (fast-forward) یا منتظر Config Google OAuth
+- PROJECT-STATUS divergence count را ثبت کن
+- Google OAuth Dashboard config (Client ID/Secret)
